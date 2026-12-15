@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Noto+Sans+SC:wght@400;500;700;900&display=swap');
+:root{color-scheme:dark;--bg:#080c16;--panel:#111a2a;--line:#29364d;--gold:#f4c76b;--text:#eef3ff;--muted:#9aa9c0}
+*{box-sizing:border-box}html,body{margin:0;min-height:100%;background:radial-gradient(ellipse at 50% 10%,#17233a 0,#080c16 62%);color:var(--text);font-family:"Noto Sans SC",system-ui,sans-serif}
+body{min-height:100vh}button,input,select{font:inherit}button{cursor:pointer;border:1px solid #45536d;background:#1a2639;color:var(--text);padding:12px 20px;border-radius:8px;transition:.18s}button:hover{border-color:var(--gold);transform:translateY(-1px);background:#24344c}button:disabled{opacity:.4;cursor:not-allowed;transform:none}.primary{background:linear-gradient(135deg,#9e672a,#e4b65d);border-color:#f2cf86;color:#1b1720;font-weight:900}.primary:hover{background:linear-gradient(135deg,#bd8138,#ffdc8d)}
+#app{min-height:100vh;min-height:100dvh;position:relative;overflow:hidden}.topbar{height:58px;display:flex;align-items:center;justify-content:space-between;padding:0 26px;border-bottom:1px solid #202b3e;background:#080c16cc;position:relative;z-index:5}.brand{font-weight:900;letter-spacing:3px}.brand span{font:600 12px Rajdhani,sans-serif;color:var(--gold);margin-left:8px;letter-spacing:2px}.connection{font-size:12px;color:#9fc6a8}
+.screen{display:none;min-height:calc(100vh - 58px);padding:24px;animation:appear .25s ease}.screen.active{display:flex}@keyframes appear{from{opacity:0;transform:translateY(5px)}to{opacity:1;transform:none}}
+#screen-home{align-items:center;justify-content:center;text-align:center;position:relative}.hero{margin-top:-30px}.eyebrow{color:var(--gold);font:700 12px Rajdhani,sans-serif;letter-spacing:4px}.hero h1{font-size:clamp(52px,9vw,104px);margin:10px 0;letter-spacing:12px;text-shadow:0 8px 40px #e3a64c55}.subtitle{color:#aab6c9;letter-spacing:3px}.menu{width:min(330px,85vw);display:grid;gap:12px;margin:42px auto 0}.menu button{font-size:17px;letter-spacing:2px;padding:15px}.home-foot{position:absolute;bottom:22px;color:#53627b;font:600 11px Rajdhani;letter-spacing:3px}
+.panel{width:min(920px,96vw);margin:auto;padding:28px;background:linear-gradient(145deg,#141e30ee,#0d1422ee);border:1px solid var(--line);border-radius:16px;box-shadow:0 25px 80px #0007}.panel.narrow{width:min(520px,95vw)}.panel h2{font-size:32px;margin:8px 0 24px}.back{padding:7px 12px;margin-bottom:15px;background:transparent}.muted{color:var(--muted);font-size:13px;line-height:1.7}.wide{width:100%;margin:7px 0}.field-label{display:block;color:#bac6d8;font-size:13px;margin:18px 0 8px}.field-label input,.field-label select,.panel>input{display:block;width:100%;margin-top:8px;padding:12px;border-radius:7px;background:#080f1c;color:white;border:1px solid #34445d}.row{display:flex;gap:10px;margin-top:15px}.row>*{flex:1}.status{padding:12px;margin-top:12px;background:#0a1220;border-radius:7px;color:#aab6c9;font-size:13px}.room-code{font:700 44px Rajdhani;letter-spacing:12px;text-align:center;color:var(--gold);padding:20px;background:#080f1c;border:1px dashed #7a633b;border-radius:10px}
+#screen-select{align-items:stretch}.select-layout{width:100%;max-width:1450px;margin:auto;display:flex;flex-direction:column}.select-heading{display:flex;align-items:center;justify-content:space-between}.select-heading h2{margin:0 0 12px}.select-body{display:grid;grid-template-columns:1fr minmax(280px,1.7fr) 1fr;gap:18px;align-items:stretch;margin:20px 0}.fighter-preview{min-height:350px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(160deg,#1a2639,#0c1321);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:18px}.fighter-preview.right{border-color:#4d435e}.fighter-sigil{width:112px;height:112px;border-radius:50%;display:grid;place-items:center;font-size:58px;font-weight:900;background:radial-gradient(circle,#ffffff33,#ffffff05);border:2px solid var(--fighter,#d95b4a);box-shadow:0 0 40px color-mix(in srgb,var(--fighter,#d95b4a),transparent 65%);margin-bottom:22px}.fighter-nickname{font-size:19px;font-weight:900}.fighter-name{font-size:28px;color:var(--gold);margin-top:4px}.fighter-preview p{font-size:12px;color:var(--muted)}.fighter-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;align-content:center}.fighter-card{min-height:118px;padding:10px 5px;display:flex;flex-direction:column;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:10px;background:#111c2d}.fighter-card.selected{border:2px solid var(--gold);background:#2b2a2a;box-shadow:0 0 20px #eab85b22}.fighter-card .mini-sigil{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-size:25px;font-weight:900;margin-bottom:7px;background:#ffffff12;border:1px solid var(--fighter)}.fighter-card b{font-size:12px}.fighter-card small{color:var(--muted);font-size:10px}.pill{border:1px solid #806b45;color:var(--gold);padding:8px 13px;border-radius:20px;font:700 12px Rajdhani}.select-footer{display:flex;align-items:center;justify-content:space-between;padding-top:15px;border-top:1px solid var(--line);color:var(--muted)}
+.stage-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.stage-card{height:130px;text-align:left;position:relative;overflow:hidden;background:linear-gradient(130deg,var(--stage1),var(--stage2));display:flex;align-items:end;font-weight:700}.stage-card:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#050914dd,transparent)}.stage-card span{position:relative}.stage-card.selected{outline:3px solid var(--gold);outline-offset:2px}.stage-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:24px;color:var(--muted)}
+.help-grid{display:grid;grid-template-columns:1fr 1fr;gap:5px 25px}.help-grid p{padding:8px 10px;background:#0b1422;border-radius:6px;color:#c2ccdc}.help-grid b{display:inline-block;min-width:110px;color:var(--gold);font-family:Rajdhani}
+.battle-screen{padding:0;position:relative;flex-direction:column;justify-content:center;min-height:calc(100vh - 58px);background:#070b14}.battle-top{position:absolute;top:12px;left:3%;right:3%;z-index:2;display:grid;grid-template-columns:1fr 70px 1fr;gap:20px;align-items:start;pointer-events:none}.combatant-ui{max-width:430px}.right-ui{justify-self:end;text-align:right}.combatant-name{font-weight:900;text-shadow:0 2px 8px #000}.bar{height:17px;border:2px solid #e8e9e9;border-radius:20px;background:#401e2a;overflow:hidden;margin:5px 0}.health-fill{height:100%;width:100%;background:linear-gradient(90deg,#af1e37,#ff5865);transition:width .15s}.right-ui .health-fill{margin-left:auto;background:linear-gradient(90deg,#ff5865,#af1e37)}.energy-bars{display:flex;gap:5px}.right-ui .energy-bars{justify-content:flex-end}.energy-bars i{display:block;width:48px;height:7px;border:1px solid #b58d48;border-radius:4px;background:#172235}.energy-bars i.full{background:linear-gradient(90deg,#d18d36,#ffe08a);box-shadow:0 0 9px #ffcf66}.combatant-ui small{font-size:10px;color:#c4cedd}.timer{font:700 34px Rajdhani;color:var(--gold);text-align:center;text-shadow:0 2px 8px #000}
+#gameCanvas{display:block;width:100%;height:100%;image-rendering:pixelated;background:#0b1422;touch-action:none}.battle-bottom{position:absolute;bottom:8px;left:2%;right:2%;display:flex;align-items:center;justify-content:space-between;gap:12px;color:#aebbd0;font-size:11px;z-index:2}.battle-bottom button{padding:7px 13px}.battle-controls{opacity:.7}.touch-controls{display:none;position:absolute;bottom:50px;left:0;right:0;justify-content:space-between;padding:0 14px;pointer-events:none}.touch-controls>div{display:flex;gap:7px;pointer-events:auto}.touch-controls button{width:48px;height:48px;padding:0;border-radius:50%;background:#14243bd9;border-color:#7586a1;touch-action:none}
+#screen-result{align-items:center;justify-content:center;text-align:center}.result-panel{max-width:560px}.result-panel h2{font-size:42px;color:var(--gold)}.winner-sigil{margin:12px auto;width:100px;height:100px;border:2px solid var(--gold);border-radius:50%;display:grid;place-items:center;font-size:50px;background:#ffffff0b}.result-panel h3{font-size:27px}.quote{color:var(--gold);font-size:17px;margin:20px 0 30px}.centered{justify-content:center}
+.modal{position:fixed;inset:0;background:#03060bd9;z-index:20;display:grid;place-items:center;padding:20px}.modal.hidden{display:none}.modal-card{width:min(420px,95vw);padding:30px;background:#151f30;border:1px solid var(--line);border-radius:14px;text-align:center}
+@media(max-width:900px){.select-body{grid-template-columns:1fr 1.5fr}.fighter-preview.right{display:none}.fighter-preview{min-height:280px}.fighter-grid{grid-template-columns:repeat(2,1fr)}.battle-controls{display:none}.touch-controls{display:flex}}
+@media(max-width:600px){.screen{padding:12px}.topbar{padding:0 14px}.select-body{grid-template-columns:1fr}.fighter-preview{min-height:180px}.fighter-preview .fighter-sigil{width:70px;height:70px;font-size:38px;margin-bottom:8px}.fighter-grid{grid-template-columns:repeat(4,1fr)}.fighter-card{min-height:90px}.fighter-card .mini-sigil{width:35px;height:35px;font-size:19px}.fighter-card b{font-size:10px}.fighter-card small{display:none}.stage-grid{grid-template-columns:repeat(2,1fr)}.stage-card{height:100px}.battle-top{left:2%;right:2%;grid-template-columns:1fr 42px 1fr;gap:6px}.combatant-name{font-size:12px}.timer{font-size:25px}.bar{height:12px}.energy-bars i{width:27px}.battle-screen{justify-content:center}.battle-bottom{bottom:4px}.battle-bottom #battleMessage{max-width:55%;font-size:10px}.battle-bottom button{font-size:11px}.help-grid{grid-template-columns:1fr}.select-heading h2{font-size:22px}}
+
+.fighter-preview{overflow:hidden;justify-content:flex-end;min-width:0;background:radial-gradient(ellipse at 50% 40%,color-mix(in srgb,var(--fighter),#101827 75%),#0c1321 75%)}
+.fighter-portrait{display:block;width:100%;height:clamp(180px,32vh,335px);object-fit:contain;object-position:center bottom;margin:0 0 12px}
+.fighter-card .fighter-avatar{display:block;width:100%;height:66px;object-fit:contain;object-position:center bottom;margin:0 0 6px}
+.touch-controls button{touch-action:none}
+@media(max-width:900px){
+ .choosing-right .fighter-preview.right{display:flex;grid-column:1;grid-row:1}
+ .choosing-right #previewLeft{display:none}
+}
+@media(max-width:600px){
+ .fighter-portrait{height:135px;margin-bottom:4px}
+ .fighter-card .fighter-avatar{height:44px}
+}
+
+.portrait-mirrored{transform:scaleX(-1)}
+.winner-portrait{display:block;width:100%;height:clamp(150px,38vh,345px);margin:0 auto;object-fit:contain}
+.winner-portrait[hidden],.winner-sigil[hidden]{display:none}
+
+/* Title screen */
+#screen-home {
+  isolation: isolate;
+  background: #110f19 url("assets/backgrounds/home.png") center / cover no-repeat;
+}
+#screen-home::before {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: radial-gradient(ellipse at 50% 55%, #090912bb, #09091238 70%), linear-gradient(0deg, #080b14bb, transparent 70%);
+  content: "";
+}
+#screen-home .hero {
+  display: grid;
+  justify-items: center;
+  gap: clamp(16px, 4vh, 34px);
+  width: 100%;
+  margin: 0;
+}
+#screen-home h1 {
+  padding: .16em .3em;
+  margin: 0;
+  border-block: 1px solid #c58a5070;
+  color: #ffe2ab;
+  font-size: clamp(42px, 8vw, 108px);
+  font-weight: 900;
+  letter-spacing: .12em;
+  text-shadow: 0 3px 0 #4d2521, 0 5px 32px #090812;
+}
+.stage-card,
+.stage-card:hover {
+  background: var(--stage-art, linear-gradient(transparent, transparent)), linear-gradient(130deg, var(--stage1), var(--stage2));
+  background-position: center;
+  background-size: cover;
+}
+@media (max-width: 600px) {
+  #screen-home { min-height: max(540px, calc(100svh - 58px)); }
+}
+
+.home-menu{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;max-width:760px;padding:0 16px}
+.home-menu button{min-height:44px}
+.fighter-card{position:relative}
+.fighter-card .fighter-avatar{width:70px;max-width:100%;height:70px;aspect-ratio:1;object-fit:cover;object-position:center top}
+.fighter-player{position:absolute;top:7px;left:5px;z-index:1;padding:2px 5px;border-radius:4px;background:#16121eea;color:var(--gold);font:700 12px Rajdhani,sans-serif;opacity:0}
+.fighter-card:hover .fighter-player,.fighter-card:focus-visible .fighter-player{opacity:1}
+.fighter-nickname{font-size:clamp(16px,2vw,27px)}
+.fighter-name{font-size:clamp(14px,1.5vw,20px)}
+.stage-bottom [hidden]{display:none}
+@media(max-width:600px){.fighter-card .fighter-avatar{width:48px;height:48px}}
+.fighter-preview.awaiting-pick > *{visibility:hidden}
+
+#screen-home .hero{gap:12px}
+#screen-home h1{border:0;padding:0;color:#ffe9be;font-family:"Noto Serif CJK SC","Songti SC",serif;font-size:clamp(46px,10.5vw,148px);letter-spacing:.13em;line-height:1.12;text-shadow:0 4px #42191e,0 10px 30px #06050b}
+#screen-home h1 span{color:#ffc681}
+.home-subtitle{margin:0 0 32px;color:#f9cd9f;font:700 clamp(14px,2vw,25px) Rajdhani,sans-serif;letter-spacing:.5em}
+.home-menu button{border-color:#b5815e;background-color:#170f20e6;min-width:110px}
+.battle-top{grid-template-columns:minmax(0,1fr) clamp(60px,14vw,110px) minmax(0,1fr)}
+.combatant-ui{width:min(100%,430px);min-width:0}
+.energy-bars i{width:clamp(25px,8vw,64px)}
+.match-hud{text-align:center;color:var(--gold);font:700 clamp(12px,2.1vw,19px) Rajdhani,sans-serif;text-shadow:0 2px 5px #000}
+.match-hud strong{display:block;font-size:clamp(18px,3.2vw,30px);line-height:1}
+.match-hud .timer{line-height:1}
+.round-banner{position:absolute;inset:0;z-index:1;display:grid;align-content:center;justify-items:center;pointer-events:none;color:#ffe6ae;text-shadow:0 4px 0 #4b181d,0 0 22px #151019}
+.round-banner[hidden]{display:none}
+.round-banner strong{font:700 clamp(54px,13vw,148px)/.94 Rajdhani,system-ui,sans-serif;letter-spacing:.055em}
+.round-banner span{margin-top:13px;font-size:clamp(16px,3vw,28px);font-weight:900}
+.result-score{font:700 27px Rajdhani,sans-serif;color:var(--gold);margin:0 0 12px}
+.help-keys b{color:var(--gold)}
+.room-code{user-select:all}
+
+/* 操作说明：与 .help-grid 同版式，并容纳新增的机制条目 */
+.help-keys{display:grid;grid-template-columns:1fr 1fr;gap:5px 25px}
+.help-keys p{padding:8px 10px;background:#0b1422;border-radius:6px;color:#c2ccdc;margin:0}
+.help-keys b{display:inline-block;min-width:110px;color:var(--gold);font-family:Rajdhani}
+.help-panel{max-height:calc(100vh - 106px);overflow-y:auto}
+.help-panel details{margin-top:12px;padding:10px 14px;background:#0b1422;border:1px solid var(--line);border-radius:8px}
+.help-panel summary{cursor:pointer;color:var(--gold);font-weight:700}
+.help-panel details p{color:#c2ccdc;font-size:13px;line-height:1.8;margin:10px 0 2px}
+@media(max-width:600px){.help-keys{grid-template-columns:1fr}.help-keys b{min-width:88px}}
+
+.energy-bars i{position:relative;overflow:hidden;height:10px}
+.energy-bars i::after{
+  content:"";position:absolute;inset:0 auto 0 0;width:var(--charge,0%);
+  background:linear-gradient(90deg,#d18d36,#ffe08a);transition:width 100ms ease-out
+}
+.right-ui .energy-bars{flex-direction:row-reverse;justify-content:flex-start}
+.right-ui .energy-bars i::after{left:auto;right:0}
+@media(prefers-reduced-motion:reduce){.energy-bars i::after{transition:none}}
+
+.pause-button{min-height:36px;white-space:nowrap;flex-shrink:0}
+.pause-button kbd{margin-left:.3em;color:var(--muted);font:inherit}
+
+/* During battle, the canvas fills the browser viewport and the HUD overlays it. */
+.battle-screen.active {
+  position: fixed;
+  inset: 0;
+  min-height: 0;
+  padding: 0;
+  z-index: 10;
+  animation: none;
+}
+body:has(.battle-screen.active) { overflow: hidden; }
+
+.control-bindings { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+.control-bindings fieldset { min-width:0; border:1px solid var(--line); border-radius:8px; display:grid; gap:6px; }
+.control-bindings button { text-align:left; padding:6px 8px; overflow-wrap:anywhere; }
+.control-bindings button[aria-pressed="true"] { border-color:var(--gold); color:var(--gold); }
+@media (max-width:490px) { .control-bindings { grid-template-columns:1fr; } }
+
+.energy-bars i[hidden] { display:none; }
+
+.fighter-preview img[hidden] { display:none; }
+.random-fighter { --fighter:#a9b7ff; }
+.random-fighter-icon { display:grid; place-items:center; height:70px; font-size:44px; font-weight:900; color:var(--fighter); }
+
+#p1Health,#p2Health { background:linear-gradient(90deg,#e5a624,#ffe87c); }
+#p1Health.critical,#p2Health.critical { background:linear-gradient(90deg,#b52133,#ff6a58); }
+#domainStatus { position:absolute;z-index:3;top:16%;left:50%;transform:translateX(-50%);padding:8px 14px;border-radius:6px;background:#101527dc;color:#fff4cb;text-align:center;white-space:nowrap;pointer-events:none; }
+#networkLatency { font:600 12px Rajdhani,sans-serif;color:#bae7ff; }
